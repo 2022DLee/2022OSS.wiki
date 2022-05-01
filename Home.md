@@ -1,3 +1,4 @@
+![data-ga090325e0_1920](https://user-images.githubusercontent.com/103304550/166136047-5de991b1-6eba-428f-82be-b9a19aa1dbc2.jpg)
 주제: 자산을 관리해주는 가계부 및 다이어리 
 
 바쁘게 사느라 자신이 얼마나 소비하였는지 신경쓰지 못할 때가 있다.
@@ -12,5 +13,5 @@
 6. 전날과 비교했을 때 얼마나 더쓰고 덜썼는지 알림
 
 역할 분담
-![data-ga090325e0_1920](https://user-images.githubusercontent.com/103304550/166136047-5de991b1-6eba-428f-82be-b9a19aa1dbc2.jpg)
+
 
